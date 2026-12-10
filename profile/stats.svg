@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Xiao&#39;s GitHub Stats, Rank: A+</title>
-        <desc id="descId">Total Stars Earned: 379, Total Commits  (last year) : 3733, Total PRs: 1056, Total Issues: 101, Contributed to (last year): 113</desc>
+        <desc id="descId">Total Stars Earned: 381, Total Commits  (last year) : 3733, Total PRs: 1058, Total Issues: 101, Contributed to (last year): 113</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 14.201093593983755;
+        stroke-dashoffset: 14.12355002467602;
       }
     }
   
@@ -169,7 +169,7 @@
         x="224.01"
         y="12.5"
         data-testid="stars"
-      >379</text>
+      >381</text>
     </g>
   </g><g transform="translate(0, 25)">
     <g class="stagger" style="animation-delay: 600ms" transform="translate(25, 0)">
